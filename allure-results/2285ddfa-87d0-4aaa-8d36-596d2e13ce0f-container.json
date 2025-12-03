@@ -1,1 +1,0 @@
-{"uuid":"2285ddfa-87d0-4aaa-8d36-596d2e13ce0f","name":"Api_Test.ValiedTestCase","children":["e8f06be7-7752-43f3-b889-9c0f9f5e62a7"],"befores":[{"name":"setUpFliter","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1764752570815,"stop":1764752572277}],"afters":[],"start":1764752570725,"stop":1764752579404}
