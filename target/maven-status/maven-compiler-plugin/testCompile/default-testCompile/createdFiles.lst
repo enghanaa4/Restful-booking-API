@@ -1,0 +1,16 @@
+Api\CreateBooking.class
+Api\DeleteBooking.class
+Pojo\BookingDatesCreate.class
+Api\GetBooking.class
+Pojo\CreateRequest.class
+Api\UpdateBooking.class
+Pojo\genericResponse.class
+Api_Test\InvalidTestCase.class
+Api\BaseUrl.class
+Pojo\AuthResponse.class
+Api\Auth_Api.class
+Pojo\CreateResponse.class
+Pojo\AuthRequest.class
+Api_Test\E2E.class
+Api_Test\AllureFilter.class
+Api_Test\ValiedTestCase.class

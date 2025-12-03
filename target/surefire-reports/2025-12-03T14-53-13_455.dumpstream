@@ -1,0 +1,5 @@
+# Created at 2025-12-03T14:53:19.389
+Boot Manifest-JAR contains absolute paths in classpath 'D:\web_aut_prj\Restful-booker\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
